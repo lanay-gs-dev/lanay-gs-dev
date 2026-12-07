@@ -1,78 +1,46 @@
 # La-Nay Grant
 
-AI Solutions Engineer building enterprise GenAI and RAG applications with AWS architecture, governance, and risk-aware delivery.
+**Data, AI & Technology Solutions Consultant**
 
-I bring 10+ years of experience across enterprise risk, data governance, automation, and analytics. My work focuses on turning messy business knowledge into AI systems that are useful, explainable, and practical to operate.
+I design and build practical solutions across enterprise data management, generative AI, intelligent automation and cloud architecture. I bring 10+ years of experience across Capital One, Cisco and Deloitte, combining consulting and hands-on technical development.
 
-## Current Focus
+## Areas of expertise
 
-- Retrieval-Augmented Generation (RAG)
-- Enterprise AI application design
-- AWS cloud architecture
-- Python-based AI workflows
-- Document processing and knowledge retrieval
-- Responsible AI, governance, and risk-aware delivery
+- **Data management:** data governance, metadata, data quality, lineage, cataloging and stewardship
+- **Applied AI:** retrieval-augmented generation (RAG), document processing, evidence retrieval, evaluation and prompt engineering
+- **Automation:** Python, SQL, UiPath, RPA and business process improvement
+- **Cloud and delivery:** AWS, containerized APIs, automated testing and Agile delivery
 
-## Featured Projects
+## Featured projects
 
-### Enterprise RAG Application
+### [Enterprise RAG Application](https://github.com/lanay-gs-dev/enterprise-rag-application)
 
-Status: Local RAG pipeline complete; AWS backend deployment slice implemented; AWS-native RAG expansion planned  
-Repository: [enterprise-rag-application](https://github.com/lanay-gs-dev/enterprise-rag-application)  
-Stack: Python, FastAPI, Streamlit, Chroma, sentence-transformers, Docker, GitHub Actions, AWS S3, IAM, ECR, ECS/Fargate, ALB, CloudWatch, unittest
+**Status:** Working local retrieval prototype; AWS backend deployment implemented.
 
-A document-based RAG application for answering questions from internal documents with traceable evidence, metadata validation, retrieval, citations, and refusal behavior.
+A document question-answering prototype with metadata validation, ranked evidence, citations and refusal behavior. Includes Streamlit and FastAPI interfaces, Docker packaging, automated tests and a 25-question evaluation dataset.
 
-Implemented now:
+- **Stack:** Python, FastAPI, Streamlit, Chroma, sentence-transformers, Docker, GitHub Actions
+- **AWS:** S3, IAM, ECR, ECS/Fargate, ALB and CloudWatch
+- **Next:** LLM-backed generation, authentication and improved refusal accuracy
 
-- Markdown document ingestion with required metadata validation
-- Deterministic paragraph-aware chunking with stable chunk IDs
-- Local embeddings and Chroma vector search
-- Retrieval layer that returns ranked evidence chunks
-- Deterministic answer/refusal response contract
-- Streamlit demo interface
-- FastAPI `/ask` endpoint returning answer, citations, refusal status, and retrieved evidence
-- Dockerized FastAPI backend deployed to AWS using ECR, ECS/Fargate, Application Load Balancer, IAM task roles, and CloudWatch logs
-- S3 document storage layout with prefix-based access-control policies for public, internal, confidential, owner, and engineer access patterns
-- GitHub Actions workflow for automated unit tests
-- Tests across ingestion, chunking, embeddings, vector storage, retrieval, refusal behavior, and API responses
+### [Small Business Operations Insights](https://github.com/lanay-gs-dev/small-business-ops-insights)
 
-AWS production mapping / next expansion:
+**Status:** MVP planning and synthetic sample data.
 
-- S3 for document storage
-- Lambda, ECS tasks, or Glue for ingestion jobs
-- Bedrock embeddings or SageMaker for managed embedding generation
-- OpenSearch Serverless or Bedrock Knowledge Bases for managed vector search
-- ECS/Fargate for the FastAPI service
-- CloudWatch, IAM, and Secrets Manager for operations and security
-- Bedrock for grounded LLM answer generation
+An analytics and AI reporting project designed to turn business data into retention insights, activity trends and weekly owner summaries. Data validation, metrics and AI summary generation are planned implementation milestones.
 
-### Small Business Operations Insights
+## Enterprise experience
 
-Status: Planning / MVP build  
-Implemented now: sample data, public project framing, and MVP workflow design  
-Planned next: data loading, metrics, retention flags, and weekly owner summary
+- **Capital One:** AI-assisted causal taxonomy mapping and technology risk
+- **Cisco:** enterprise data governance, data products and curation standards
+- **Deloitte:** technology consulting, data governance and intelligent automation
 
-A lightweight analytics and AI reporting project for a small service-based business, focused on turning spreadsheet-style data into retention insights, activity trends, and a plain-English weekly owner summary.
+## Technologies
 
-Focus areas:
+Python · SQL · SAS · UiPath · Atlan · Alation · FastAPI · Streamlit · Docker · AWS · GitHub Actions · Snowflake · Databricks · Tableau
 
-- Business process analysis
-- Requirements discovery
-- Sample data design
-- Retention and activity metrics
-- Practical GenAI use cases for small business operations
+## Current focus
 
-This project demonstrates how AI can be applied to real operational problems without overcomplicating the solution.
+AI-enabled data governance, retrieval quality, intelligent automation and AWS architecture. Portfolio projects use synthetic data and distinguish implemented functionality from planned enhancements.
 
-## Tools & Technologies
-
-Python · FastAPI · Streamlit · Chroma · sentence-transformers · Docker · GitHub Actions · unittest · AWS architecture · S3 · IAM · ECR · ECS/Fargate · ALB · CloudWatch · Lambda · Bedrock · OpenSearch · SQL · Snowflake · Databricks · Tableau · GitHub
-
-## Now
-
-Building AI engineering portfolio projects focused on enterprise RAG, document processing, retrieval, evaluation, AWS deployment, and cloud architecture patterns.
-
-AWS Certified AI Practitioner scheduled for August 2026.
-
-[LinkedIn](https://www.linkedin.com/in/lanaygrant)
+[Connect on LinkedIn](https://www.linkedin.com/in/lanaygrant)
