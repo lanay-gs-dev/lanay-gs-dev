@@ -1,46 +1,41 @@
 # La-Nay Grant
 
-**Data, AI & Technology Solutions Consultant**
+**Data governance and risk professional building hands-on AI: RAG, agents and automation.**
 
-I design and build practical solutions across enterprise data management, generative AI, intelligent automation and cloud architecture. I bring 10+ years of experience across Capital One, Cisco and Deloitte, combining consulting and hands-on technical development.
-
-## Areas of expertise
-
-- **Data management:** data governance, metadata, data quality, lineage, cataloging and stewardship
-- **Applied AI:** retrieval-augmented generation (RAG), document processing, evidence retrieval, evaluation and prompt engineering
-- **Automation:** Python, SQL, UiPath, RPA and business process improvement
-- **Cloud and delivery:** AWS, containerized APIs, automated testing and Agile delivery
+I spent 10+ years at Capital One, Cisco and Deloitte making enterprise data trustworthy: governance, metadata, data quality and technology risk. I learn fastest by building, so I am now developing hands-on AI systems, starting with retrieval-augmented generation (RAG) and moving toward agentic workflows. My governance and risk background shapes how I build: evidence-backed answers, quality checks, human review and clear limits on what a system should refuse to do.
 
 ## Featured projects
 
+### [AI-Enabled Data Governance Accelerator](https://github.com/lanay-gs-dev/enterprise-data-governance-accelerator)
+A working Streamlit application that connects discovery and maturity assessment to metadata enrichment, executable data quality rules, reviewed master data (MDM) golden records and a 30/60/90-day roadmap. Includes role-based review and approval, an audit trail, 29 automated tests and optional local LLM metadata drafting. Uses a fictional client and synthetic data.
+
+**Stack:** Python, Streamlit, SQLite, Pydantic, pytest, GitHub Actions, optional Ollama
+
 ### [Enterprise RAG Application](https://github.com/lanay-gs-dev/enterprise-rag-application)
+A document question-answering prototype with metadata validation, ranked evidence, citations and refusal behavior. Includes Streamlit and FastAPI interfaces, Docker packaging, automated tests and a 25-question evaluation dataset. Status: working local prototype with an AWS backend deployment implemented. Next: LLM-backed generation, authentication and better refusal accuracy.
 
-**Status:** Working local retrieval prototype; AWS backend deployment implemented.
+**Stack:** Python, FastAPI, Streamlit, Chroma, sentence-transformers, Docker, GitHub Actions, AWS (S3, IAM, ECR, ECS/Fargate, ALB, CloudWatch)
 
-A document question-answering prototype with metadata validation, ranked evidence, citations and refusal behavior. Includes Streamlit and FastAPI interfaces, Docker packaging, automated tests and a 25-question evaluation dataset.
+## Strengths
 
-- **Stack:** Python, FastAPI, Streamlit, Chroma, sentence-transformers, Docker, GitHub Actions
-- **AWS:** S3, IAM, ECR, ECS/Fargate, ALB and CloudWatch
-- **Next:** LLM-backed generation, authentication and improved refusal accuracy
+**Data management:** governance, metadata, data quality, lineage, cataloging, stewardship (Atlan, Alation)
 
-### [Small Business Operations Insights](https://github.com/lanay-gs-dev/small-business-ops-insights)
+**Applied AI:** RAG, document processing, evaluation, prompt engineering
 
-**Status:** MVP planning and synthetic sample data.
+**Automation:** Python, SQL, UiPath, RPA, process improvement
 
-An analytics and AI reporting project designed to turn business data into retention insights, activity trends and weekly owner summaries. Data validation, metrics and AI summary generation are planned implementation milestones.
+**Delivery:** AWS, containerized APIs, automated testing, Agile
 
-## Enterprise experience
+## Background
 
-- **Capital One:** AI-assisted causal taxonomy mapping and technology risk
-- **Cisco:** enterprise data governance, data products and curation standards
-- **Deloitte:** technology consulting, data governance and intelligent automation
+**Capital One:** AI-assisted causal taxonomy mapping and technology risk
 
-## Technologies
+**Cisco:** enterprise data governance, data products and curation standards
 
-Python · SQL · SAS · UiPath · Atlan · Alation · FastAPI · Streamlit · Docker · AWS · GitHub Actions · Snowflake · Databricks · Tableau
+**Deloitte:** technology consulting, data governance and intelligent automation
 
 ## Current focus
 
-AI-enabled data governance, retrieval quality, intelligent automation and AWS architecture. Portfolio projects use synthetic data and distinguish implemented functionality from planned enhancements.
+Hands-on RAG and agent building, AI-enabled data governance and AWS architecture. Portfolio projects are learning projects built on synthetic data. They are not production systems, and each README separates what is implemented from what is planned.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/lanaygrant)
