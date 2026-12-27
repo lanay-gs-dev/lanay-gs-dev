@@ -1,5 +1,7 @@
 # La-Nay Grant
 
+![Applied AI, data governance, and intelligent automation](assets/ai-data-profile-banner.jpg)
+
 **Applied AI & Data Solutions Consultant**
 
 I build practical solutions using emerging technologies, with a focus on generative AI, agentic workflows, RAG and intelligent automation. I learn fastest by building and applying new technologies to real-world business challenges.
