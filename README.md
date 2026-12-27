@@ -1,8 +1,10 @@
 # La-Nay Grant
 
-**Data governance and risk professional building hands-on AI: RAG, agents and automation.**
+**Applied AI & Data Solutions Consultant**
 
-I spent 10+ years at Capital One, Cisco and Deloitte making enterprise data trustworthy: governance, metadata, data quality and technology risk. I learn fastest by building, so I am now developing hands-on AI systems, starting with retrieval-augmented generation (RAG) and moving toward agentic workflows. My governance and risk background shapes how I build: evidence-backed answers, quality checks, human review and clear limits on what a system should refuse to do.
+I build practical solutions using emerging technologies, with a focus on generative AI, agentic workflows, RAG and intelligent automation. I learn fastest by building and applying new technologies to real-world business challenges.
+
+With 10+ years of enterprise experience at Capital One, Cisco and Deloitte, I bring a distinct perspective to technical solution development: integrating data governance, quality, risk and human oversight into the technologies I build. That means evidence-backed answers, quality checks, human review and clear limits on what a system should refuse to do.
 
 ## Featured projects
 
